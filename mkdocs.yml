@@ -6,7 +6,11 @@ repo_url: https://github.com/jordigilh/kubernaut
 repo_name: jordigilh/kubernaut
 edit_uri: ""
 
-copyright: Copyright &copy; 2026 Kubernaut Contributors
+copyright: >-
+  Copyright &copy; 2026 Kubernaut Contributors &middot;
+  &ldquo;Kubernaut&rdquo; and the Kubernaut logo are unregistered trademarks of
+  Jordi Gil &middot;
+  <a href="https://github.com/jordigilh/kubernaut/blob/main/TRADEMARKS.md">Trademark policy</a>
 
 theme:
   name: material

@@ -66,3 +66,8 @@ See [Contributing](https://jordigilh.github.io/kubernaut-docs/latest/contributin
 ## License
 
 [Apache License 2.0](LICENSE)
+
+"Kubernaut" and the Kubernaut logo are unregistered trademarks of Jordi Gil. The
+Apache License 2.0 grants no right to use the name or logo. Forks and derivative
+distributions must use their own name. See
+[TRADEMARKS.md](https://github.com/jordigilh/kubernaut/blob/main/TRADEMARKS.md).
